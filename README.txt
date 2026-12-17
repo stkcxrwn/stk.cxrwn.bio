@@ -34,7 +34,12 @@
 - Gorilla Tag Copy Developer
 - Discord Server Maker
 - Birthday: May 22
-- Suicide On My Brain Feel I'm Better Off Gone Break Down In A Corner I'm Feeling Alone Fuck My Life And I don't Mind Dying
+- Suicide On My Brain Feel I'm Better Off Gone
+- Break Down In A Corner I'm Feeling Alone
+- Lil bro in his grave how he died hate to mention
+- Groups:
+- STK
+- .ᴹᴹᴴ
 
 ---
 
