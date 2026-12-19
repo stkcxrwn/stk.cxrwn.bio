@@ -336,3 +336,8 @@ footer {
   .page { padding-top: 25px; }
   .profile-card { border-radius: 22px; padding: 26px 17px 20px; }
 }
+
+.online-dot.online  { background: #23a55a !important; box-shadow: 0 0 8px #23a55a; }
+.online-dot.idle    { background: #f0b232 !important; box-shadow: 0 0 8px #f0b232; }
+.online-dot.dnd     { background: #f23f43 !important; box-shadow: 0 0 8px #f23f43; }
+.online-dot.offline { background: #80848e !important; box-shadow: none; }
